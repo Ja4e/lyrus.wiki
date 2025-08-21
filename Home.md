@@ -5,7 +5,7 @@ Configurations currently only avaliable within the directories where the python 
 
 
 Default configuration please do remove commentings before applying these into the configs
-
+```
 { 
 	"global": {
 		"logs_dir": "logs",
@@ -125,3 +125,4 @@ Default configuration please do remove commentings before applying these into th
 		"align_right": "3"
 	}	
 }
+```
