@@ -7,7 +7,10 @@ Configurations currently only avaliable within the directories where the python 
 Default configuration please do remove commentings before applying these into the configs
 
 
-configs can be stored under ~/.config/lyrus editable through the code
+configs can be stored under ~/.config/lyrus 
+save it as config.json
+
+edit:
 
 ```
 { 
