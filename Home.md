@@ -8,7 +8,7 @@ Default configuration please do remove commentings before applying these into th
 ```
 { 
 	"global": {
-		"logs_dir": "logs",
+		"logs_dir": "~/.local/state/lyrus", // Accepts   ./logs
 		"log_file": "application.log", // useless line but incase i decided to update the code
 		"log_level": "FATAL", // a list of log levels shown above in LOG_LEVELS dictionary
 		"lyrics_timeout_log": "lyrics_timeouts.log", // stored under that logs_dir
@@ -48,7 +48,7 @@ Default configuration please do remove commentings before applying these into th
 	"terminal_states": ["done", "instrumental", "time_out", "failed", "mpd", "clear", "cmus"], // ignore these too
 	"lyrics": { // possible tweakings for poor networks
 		"search_timeout": 15,
-		"cache_dir": "synced_lyrics",
+		"cache_dir": "~/.local/share/lyrus/synced_lyrics", // allows  ./synced_lyrics
 		"local_extensions": ["a2", "lrc", "txt"], // a2 currently broken dont use that yet
 		"validation": {"title_match_length": 15, "artist_match_length": 15}
 	},
