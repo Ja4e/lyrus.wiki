@@ -264,7 +264,7 @@ You can maintain a `config.jsonc` (with comments) for editing, and run a preproc
 				"proximity_min_threshold_sec": 0.00,
 				"proximity_max_threshold_sec": 1
 			},
-			"sync_offset_sec": 0.0001,
+			"sync_offset_sec": 0.0008,
 			"VRR_R_bol": false,
 			"VRR_bol": false
 		}
