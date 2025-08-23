@@ -266,7 +266,8 @@ You can maintain a `config.jsonc` (with comments) for editing, and run a preproc
 			},
 			"sync_offset_sec": 0.0008,
 			"VRR_R_bol": false,
-			"VRR_bol": false
+			"VRR_bol": false,
+			"subframe_interpolation": true,
 		}
 	},
 	"key_bindings": {
