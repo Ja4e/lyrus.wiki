@@ -289,3 +289,32 @@ You can maintain a `config.jsonc` (with comments) for editing, and run a preproc
 }
 ```
 
+
+---
+### higher interval sync setting you might want, the default setting is actually not bad
+```json
+    "sync": {
+      "refresh_interval_ms": 500,
+      "coolcpu_ms": 200,
+      "smart-tracking": 0,
+      "bisect_offset": 0,
+      "proximity_threshold": 0,
+      "wrap_width_percent": 90,
+      "smart_refresh_duration": 1,
+      "smart_coolcpu_ms": 25,
+      "jump_threshold_sec": 1,
+      "end_trigger_threshold_sec": 1,
+      "proximity": {
+        "smart-proximity": true,
+        "refresh_proximity_interval_ms": 10,
+        "smart_coolcpu_ms_v2": 10,
+        "proximity_threshold_sec": 0.1,
+        "proximity_threshold_percent": 200,
+        "proximity_min_threshold_sec": 0.0,
+        "proximity_max_threshold_sec": 1.5
+      },
+      "sync_offset_sec": 0.001,
+      "VRR_R_bol": false,
+      "VRR_bol": false
+    }
+```
