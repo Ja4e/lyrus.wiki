@@ -79,7 +79,6 @@ You can maintain a `config.jsonc` (with comments) for editing, and run a preproc
 * **host**: Redis server host (string). Can be overridden by the `REDIS_HOST` environment variable.
 * **port**: Redis port (integer). Can be overridden by the `REDIS_PORT` environment variable.
 
----
 
 ---
 
