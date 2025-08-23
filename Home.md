@@ -43,7 +43,46 @@ You can maintain a `config.jsonc` (with comments) for editing, and run a preproc
 
 ---
 
-# Player Settings
+Got it. Since we confirmed your current `lyrus` codebase does **not** support those `"env"/"default"` wrappers, the wiki should reflect the **actual working JSON schema**. Here’s the corrected update:
+
+---
+
+## Player Settings
+
+```json
+"player": {
+  "prioritize_cmus": true,
+  "mpd": {
+    "host": "localhost",
+    "port": 6600,
+    "password": null,
+    "timeout": 10
+  }
+}
+```
+
+* **prioritize\_cmus**: If true, cmus player takes priority over MPD.
+* **mpd.host**: MPD server hostname (string).
+* **mpd.port**: MPD server port (integer).
+* **mpd.password**: MPD password (null if not required).
+* **mpd.timeout**: Timeout in seconds for MPD connections (integer).
+
+---
+
+## Redis Settings  *(currently unused / incomplete implementation)*
+
+```json
+"redis": {
+  "enabled": false,
+  "host": "localhost",
+  "port": 6379
+}
+```
+
+* **enabled**: Enable Redis caching (boolean).
+* **host**: Redis server host (string).
+* **port**: Redis port (integer).
+
 
 ---
 
