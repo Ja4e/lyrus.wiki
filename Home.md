@@ -43,41 +43,7 @@ You can maintain a `config.jsonc` (with comments) for editing, and run a preproc
 
 ---
 
-##  Player Settings
-
-```json
-"player": {
-  "prioritize_cmus": true,
-  "mpd": {
-    "host": {"env": "MPD_HOST", "default": "localhost"},
-    "port": {"env": "MPD_PORT", "default": 6600},
-    "password": {"env": "MPD_PASSWORD", "default": null},
-    "timeout": 10
-  }
-}
-```
-
-* **prioritize\_cmus**: If true, cmus player takes priority over MPD.
-* **mpd.host**: MPD server hostname.
-* **mpd.port**: MPD server port.
-* **mpd.password**: MPD password (null if not needed).
-* **mpd.timeout**: Timeout in seconds for MPD connections.
-
----
-
-##  Redis Settings  (not implemented properly yet ignore)
-
-```json
-"redis": {
-  "enabled": false,
-  "host": {"env": "REDIS_HOST", "default": "localhost"},
-  "port": {"env": "REDIS_PORT", "default": 6379}
-}
-```
-
-* **enabled**: Enable Redis caching.
-* **host**: Redis server host.
-* **port**: Redis port.
+# Player Settings
 
 ---
 
