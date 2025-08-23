@@ -43,12 +43,6 @@ You can maintain a `config.jsonc` (with comments) for editing, and run a preproc
 
 ---
 
-Got it. Since we confirmed your current `lyrus` codebase does **not** support those `"env"/"default"` wrappers, the wiki should reflect the **actual working JSON schema**. Here’s the corrected update:
-
----
-
----
-
 ## Player Settings
 
 ```json
