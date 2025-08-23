@@ -193,21 +193,21 @@ You can maintain a `config.jsonc` (with comments) for editing, and run a preproc
 		"log_retention_days": 10,
 		"max_debug_count": 100,
 		"max_log_count": 100,
-		"enable_debug": {"env": "DEBUG", "default": "0"}
+		"enable_debug": true
 	},
 	"player": {
 		"prioritize_cmus": true,
 		"mpd": {
-			"host": {"env": "MPD_HOST", "default": "localhost"},
-			"port": {"env": "MPD_PORT", "default": 6600},
-			"password": {"env": "MPD_PASSWORD", "default": null},
+			"host": "localhost",
+			"port": 6600,
+			"password": null,
 			"timeout": 10
 		}
 	},
 	"redis": {
 		"enabled": false,
-		"host": {"env": "REDIS_HOST", "default": "localhost"},
-		"port": {"env": "REDIS_PORT", "default": 6379}
+		"host": "localhost",
+		"port": 6379
 	},
 	"status_messages": {
 		"start": "Starting lyric search...",
@@ -227,21 +227,24 @@ You can maintain a `config.jsonc` (with comments) for editing, and run a preproc
 		"search_timeout": 15,
 		"cache_dir": "~/.local/share/lyrus/synced_lyrics",
 		"local_extensions": ["a2", "lrc", "txt"],
-		"validation": {"title_match_length": 15, "artist_match_length": 15}
+		"validation": {
+			"title_match_length": 15,
+			"artist_match_length": 15
+		}
 	},
 	"ui": {
 		"alignment": "left",
 		"name": true,
 		"colors": {
 			"txt": {
-				"active": {"env": "TXT_ACTIVE", "default": "254"},
-				"inactive": {"env": "TXT_INACTIVE", "default": "white"}
+				"active": "254",
+				"inactive": "white"
 			},
 			"lrc": {
-				"active": {"env": "LRC_ACTIVE", "default": "green"},
-				"inactive": {"env": "LRC_INACTIVE", "default": "250"}
+				"active": "green",
+				"inactive": "250"
 			},
-			"error": {"env": "ERROR_COLOR", "default": 196}
+			"error": 196
 		},
 		"scroll_timeout": 4,
 		"sync": {
@@ -261,7 +264,7 @@ You can maintain a `config.jsonc` (with comments) for editing, and run a preproc
 				"smart_coolcpu_ms_v2": 50,
 				"proximity_threshold_sec": 0.1,
 				"proximity_threshold_percent": 100,
-				"proximity_min_threshold_sec": 0.00,
+				"proximity_min_threshold_sec": 0.0,
 				"proximity_max_threshold_sec": 1
 			},
 			"sync_offset_sec": 0.0008,
