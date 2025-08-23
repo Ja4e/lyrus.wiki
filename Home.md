@@ -150,6 +150,7 @@ You can maintain a `config.jsonc` (with comments) for editing, and run a preproc
 * **sync\_offset\_sec**: Manual sync offset adjustment.
 * **VRR\_bol / VRR\_R\_bol**: Experimental frame-sync options.
 * **proximity**: Fine-tuning for proximity-based sync.
+* **subframe_interpolation**: Smooth Scroll based on line
 
 ---
 
