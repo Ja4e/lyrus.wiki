@@ -20,7 +20,7 @@ You can maintain a `config.jsonc` (with comments) for editing, and run a preproc
 
 ```json
 "global": {
-  "logs_dir": "~/.local/state/lyrus",
+  "logs_dir": "~/.cache/lyrus",
   "log_file": "application.log",
   "log_level": "FATAL",
   "lyrics_timeout_log": "lyrics_timeouts.log",
@@ -110,7 +110,7 @@ You can maintain a `config.jsonc` (with comments) for editing, and run a preproc
 ```json
 "lyrics": {
   "search_timeout": 15,
-  "cache_dir": "~/.local/share/lyrus/synced_lyrics",
+  "cache_dir": "~/.cache/synced_lyrics",
   "local_extensions": ["a2", "lrc", "txt"],
   "validation": {"title_match_length": 15, "artist_match_length": 15}
 }
@@ -187,7 +187,7 @@ You can maintain a `config.jsonc` (with comments) for editing, and run a preproc
 ```json
 {
   "global": {
-    "logs_dir": "~/.local/state/lyrus",
+    "logs_dir": "~/.cache/lyrus",
     "log_file": "application.log",
     "log_level": "FATAL",
     "lyrics_timeout_log": "lyrics_timeouts.log",
@@ -228,7 +228,7 @@ You can maintain a `config.jsonc` (with comments) for editing, and run a preproc
   "terminal_states": ["done", "instrumental", "time_out", "failed", "mpd", "clear", "cmus"],
   "lyrics": {
     "search_timeout": 15,
-    "cache_dir": "~/.local/share/lyrus/synced_lyrics",
+    "cache_dir": "~/.cache/lyrus/synced_lyrics",
     "local_extensions": ["a2", "lrc", "txt"],
     "validation": {"title_match_length": 15, "artist_match_length": 15}
   },
