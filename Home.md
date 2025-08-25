@@ -218,7 +218,8 @@ You can maintain a `config.jsonc` (with comments) for editing, and run a preproc
     "instrumental": "Instrumental track detected",
     "time_out": "In time-out log",
     "failed": "No lyrics found",
-    "mpd": "scanning for MPD activity",
+    "no_player": "scanning for activity",
+    "mpd": "",
     "cmus": "loading cmus",
     "done": "Loaded",
     "clear": ""
