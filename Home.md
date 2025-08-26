@@ -47,7 +47,9 @@ You can maintain a `config.jsonc` (with comments) for editing, and run a preproc
 
 ```json
 "player": {
-  "prioritize_cmus": true,
+    "enable_cmus": true,
+    "enable_mpd": true,
+    "enable_playerctl": true,
   "mpd": {
     "host": {"env": "MPD_HOST", "default": "localhost"},
     "port": {"env": "MPD_PORT", "default": 6600},
@@ -57,7 +59,10 @@ You can maintain a `config.jsonc` (with comments) for editing, and run a preproc
 }
 ```
 
-* **prioritize\_cmus**: If true, cmus player takes priority over MPD.
+* **enable_cmus**: If true, cmus player takes priority over MPD.
+* **enable_mpd**: If true, MPD player takes priority over playerctl.
+* **enable_playerctl**: If true, playerctl player takes priority after mpd
+Its in order
 * **mpd.host**: MPD server hostname (string). Can be overridden by the `MPD_HOST` environment variable.
 * **mpd.port**: MPD server port (integer). Can be overridden by the `MPD_PORT` environment variable.
 * **mpd.password**: MPD password (null if not required). Can be overridden by the `MPD_PASSWORD` environment variable.
@@ -198,7 +203,9 @@ You can maintain a `config.jsonc` (with comments) for editing, and run a preproc
     "enable_debug": {"env": "DEBUG", "default": "0"}
   },
   "player": {
-    "prioritize_cmus": true,
+    "enable_cmus": true,
+    "enable_mpd": true,
+    "enable_playerctl": true,
     "mpd": {
       "host": {"env": "MPD_HOST", "default": "localhost"},
       "port": {"env": "MPD_PORT", "default": 6600},
