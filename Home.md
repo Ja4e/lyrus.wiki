@@ -115,7 +115,7 @@ Its in order
 ```json
 "lyrics": {
   "search_timeout": 15,
-  "cache_dir": "~/.cache/synced_lyrics",
+  "cache_dir": "~/.local/state/lyrus/synced_lyrics",
   "local_extensions": ["a2", "lrc", "txt"],
   "validation": {"title_match_length": 15, "artist_match_length": 15}
 }
@@ -235,7 +235,7 @@ Its in order
   "terminal_states": ["done", "instrumental", "time_out", "failed", "mpd", "clear", "cmus"],
   "lyrics": {
     "search_timeout": 15,
-    "cache_dir": "~/.cache/lyrus/synced_lyrics",
+    "cache_dir": "~/.local/state/lyrus/synced_lyrics",
     "local_extensions": ["a2", "lrc", "txt"],
     "validation": {"title_match_length": 15, "artist_match_length": 15}
   },
