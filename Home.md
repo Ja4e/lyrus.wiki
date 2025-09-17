@@ -121,7 +121,7 @@ Its in order
   "Syncedlyrics": true,
   "Sources": ["Musixmatch", "Lrclib", "NetEase", "Megalobiz", "Genius"],
   "Fallback": true,
-  "Format_priority": ['a2', 'lrc' ,"txt"]
+  "Format_priority": ["a2", "lrc" ,"txt"]
 }
 ```
 
@@ -248,7 +248,7 @@ Its in order
     "Syncedlyrics": true,
     "Sources": ["Musixmatch", "Lrclib", "NetEase", "Megalobiz", "Genius"],
     "Fallback": true,
-    "Format_priority": ['a2', 'lrc' ,"txt"]
+    "Format_priority": ["a2", "lrc" ,"txt"]
   },
   "ui": {
     "alignment": "left",
