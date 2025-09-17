@@ -121,7 +121,7 @@ Its in order
   "Syncedlyrics": true,
   "Sources": ["Musixmatch", "Lrclib", "NetEase", "Megalobiz", "Genius"],
   "Fallback": true,
-  "Allow_txt": true
+  "Format_priority": ['a2', 'lrc' ,"txt"]
 }
 ```
 
@@ -132,7 +132,7 @@ Its in order
 * **Syncedlyrics**: Boolean to Syncedlyrics sources
 * **Sources**: LIst of the sources
 * **Fallback**L LRCLIB as fallback (legacy)
-* **Allow_txt**: Allows option to disable txt
+* **Format_priority**: Can be adjusted to delete or added not to save in order
 ---
 
 ##  UI Settings
