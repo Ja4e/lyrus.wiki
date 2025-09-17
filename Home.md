@@ -245,6 +245,10 @@ Its in order
     "cache_dir": "~/.local/state/lyrus/synced_lyrics",
     "local_extensions": ["a2", "lrc", "txt"],
     "validation": {"title_match_length": 15, "artist_match_length": 15}
+    "Syncedlyrics": true,
+    "Sources": ["Musixmatch", "Lrclib", "NetEase", "Megalobiz", "Genius"],
+    "Fallback": true,
+    "Allow_txt": true
   },
   "ui": {
     "alignment": "left",
