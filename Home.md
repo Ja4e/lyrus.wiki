@@ -248,7 +248,7 @@ Its in order
     "Syncedlyrics": true,
     "Sources": ["Musixmatch", "Lrclib", "NetEase", "Megalobiz", "Genius"],
     "Fallback": true,
-    "Allow_txt": true
+    "Format_priority": ['a2', 'lrc' ,"txt"]
   },
   "ui": {
     "alignment": "left",
