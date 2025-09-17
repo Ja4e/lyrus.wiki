@@ -118,6 +118,10 @@ Its in order
   "cache_dir": "~/.local/state/lyrus/synced_lyrics",
   "local_extensions": ["a2", "lrc", "txt"],
   "validation": {"title_match_length": 15, "artist_match_length": 15}
+  "Syncedlyrics": true,
+  "Sources": ["Musixmatch", "Lrclib", "NetEase", "Megalobiz", "Genius"],
+  "Fallback": true,
+  "Allow_txt": true
 }
 ```
 
@@ -125,7 +129,10 @@ Its in order
 * **cache\_dir**: Directory where synced lyrics are cached.
 * **local\_extensions**: Supported local file extensions (`a2` broken).
 * **validation**: Minimum match length for title/artist.
-
+* **Syncedlyrics**: Boolean to Syncedlyrics sources
+* **Sources**: LIst of the sources
+* **Fallback**L LRCLIB as fallback (legacy)
+* **Allow_txt**: Allows option to disable txt
 ---
 
 ##  UI Settings
