@@ -202,11 +202,6 @@ Its in order
       "timeout": 10
     }
   },
-  "redis": {
-    "enabled": false,
-    "host": {"env": "REDIS_HOST", "default": "localhost"},
-    "port": {"env": "REDIS_PORT", "default": 6379}
-  },
   "status_messages": {
     "start": "Starting lyric search...",
     "local": "Checking local files",
