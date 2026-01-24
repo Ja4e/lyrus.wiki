@@ -67,24 +67,6 @@ Its in order
 * **mpd.port**: MPD server port (integer). Can be overridden by the `MPD_PORT` environment variable.
 * **mpd.password**: MPD password (null if not required). Can be overridden by the `MPD_PASSWORD` environment variable.
 * **mpd.timeout**: Timeout in seconds for MPD connections (integer).
-
----
-
-## Redis Settings  *(currently unused / incomplete implementation)*
-
-```json
-"redis": {
-  "enabled": false,
-  "host": {"env": "REDIS_HOST", "default": "localhost"},
-  "port": {"env": "REDIS_PORT", "default": 6379}
-}
-```
-
-* **enabled**: Enable Redis caching (boolean).
-* **host**: Redis server host (string). Can be overridden by the `REDIS_HOST` environment variable.
-* **port**: Redis port (integer). Can be overridden by the `REDIS_PORT` environment variable.
-
-
 ---
 
 ##  Status Messages
