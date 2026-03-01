@@ -424,7 +424,7 @@ Several settings can be overridden at runtime using environment variables. These
 ```json
     "sync": {
       "refresh_interval_ms": 500,
-      "coolcpu_ms": 200,
+      "coolcpu_ms": 100,
       "smart-tracking": 0,
       "bisect_offset": 0,
       "proximity_threshold": 0,
@@ -435,7 +435,7 @@ Several settings can be overridden at runtime using environment variables. These
       "end_trigger_threshold_sec": 1,
       "proximity": {
         "smart-proximity": true,
-        "refresh_proximity_interval_ms": 10,
+        "refresh_proximity_interval_ms": 0,
         "smart_coolcpu_ms_v2": 10,
         "proximity_threshold_sec": 0.1,
         "proximity_threshold_percent": 200,
