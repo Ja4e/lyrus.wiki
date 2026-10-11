@@ -219,7 +219,8 @@ Controls appearance and terminal behaviour.
     "auto_window_samples": 10,
     "weighted_average": true,
     "weighted_average_decay": 0.98,
-    "weighted_average_floor_var_ms2": 0.25
+    "weighted_average_floor_var_ms2": 0.25,
+    "seek_hard_reanchor": true
   },
   "subprocess_compensated_anchor": true,
   "fresh_position_clock": true,
