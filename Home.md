@@ -273,7 +273,8 @@ The phase lock predicts the wall-clock time of cmus's 1 Hz integer position tick
   "auto_window_samples": 10,
   "weighted_average": true,
   "weighted_average_decay": 0.98,
-  "weighted_average_floor_var_ms2": 0.25
+  "weighted_average_floor_var_ms2": 0.25,
+  "seek_hard_reanchor": true
 }
 ```
 
@@ -288,6 +289,7 @@ The phase lock predicts the wall-clock time of cmus's 1 Hz integer position tick
 | `weighted_average` | boolean | `true` | **Estimator selection.** `false` = tightest-window ratchet (deterministic, monotonic, optimal for bounded noise). `true` = inverse-variance averaging over all observations with exponential forgetting (robust to outliers, optimal for Gaussian noise, ~20% tighter in steady state). |
 | `weighted_average_decay` | float | `0.98` | Per-observation decay of the running sums when `weighted_average` is enabled. `0.98` → ~50-observation effective memory. Lower = faster adaptation, higher = smoother. Valid range: `(0, 0.9999)`. |
 | `weighted_average_floor_var_ms2` | float | `0.25` | Minimum variance (in ms²) attributed to any single observation. Prevents a spuriously short window from contributing unbounded weight to the sum. `0.25` → $\sigma_{\min} = 0.5\text{ ms}$. |
+| `seek_hard_reanchor` | boolean | `true` | **Seek handling.** When `true`, a detected seek (drift > `jump_threshold_sec` while playing) becomes a hard position re-anchor: the poll timestamp of the seek observation is used verbatim as the extrapolation anchor, and the seek sample is excluded from phase-lock learning. When `false`, falls back to legacy behaviour where the seek sample still feeds `observe()` before the lock is reset. |
 
 ### Anchor Compensation
 
@@ -480,7 +482,8 @@ Several settings can be overridden at runtime using environment variables. These
         "auto_window_samples": 10,
         "weighted_average": true,
         "weighted_average_decay": 0.98,
-        "weighted_average_floor_var_ms2": 0.25
+        "weighted_average_floor_var_ms2": 0.25,
+        "seek_hard_reanchor": true
       },
       "subprocess_compensated_anchor": true,
       "fresh_position_clock": true,
@@ -550,7 +553,8 @@ Designed for systems with low subprocess invocation overhead (e.g. fast `cmus-re
     "auto_window_samples": 10,
     "weighted_average": true,
     "weighted_average_decay": 0.98,
-    "weighted_average_floor_var_ms2": 0.25
+    "weighted_average_floor_var_ms2": 0.25,
+    "seek_hard_reanchor": true
   },
   "subprocess_compensated_anchor": true,
   "fresh_position_clock": true,
